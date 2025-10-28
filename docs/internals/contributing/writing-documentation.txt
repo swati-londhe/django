@@ -3,9 +3,10 @@ Writing documentation
 =====================
 
 We place high importance on the consistency and readability of documentation.
-After all, Django was created in a journalism environment! So we treat our
-documentation like we treat our code: we aim to improve it as often as
-possible.
+After all, Django was originally developed in a journalism environment.
+Therefore, we treat our documentation with the same importance as our code and
+strive to improve it continuously.
+
 
 Documentation changes generally come in two forms:
 
